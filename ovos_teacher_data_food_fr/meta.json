@@ -1,0 +1,14 @@
+{
+ "id": "food-fr",
+ "country": "FR",
+ "langs": [
+  "fr"
+ ],
+ "name": "Ciqual",
+ "source": "Anses. Table de composition nutritionnelle des aliments Ciqual 2025 (doi:10.57745/RDMHWY)",
+ "url": "https://ciqual.anses.fr",
+ "license": "Licence Ouverte / Open Licence 2.0 (etalab-2.0)",
+ "license_url": "https://www.etalab.gouv.fr/licence-ouverte-open-licence/",
+ "credit": "Valeurs nutritionnelles : Anses, Table Ciqual 2025 (Licence Ouverte 2.0). Nutrient values from the Anses Ciqual 2025 food composition table (Etalab Open Licence 2.0).",
+ "checked": "2026-12-09"
+}

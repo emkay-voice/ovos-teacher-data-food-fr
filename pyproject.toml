@@ -1,0 +1,39 @@
+[build-system]
+requires = ["setuptools>=64"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "ovos-teacher-data-food-fr"
+version = "0.1.0a1"
+description = "What is in the food – nutrients per 100 g from Ciqual (France) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core)."
+readme = "README.md"
+license = {text = "Apache-2.0 (code); data: Licence Ouverte / Open Licence 2.0 (etalab-2.0)"}
+authors = [{name = "emkay-voice"}]
+maintainers = [{name = "Andreas Lorensen"}]
+requires-python = ">=3.10"
+keywords = ["ovos", "openvoiceos", "emkay", "teacher", "data", "food", "nutrition", "food-composition", "france"]
+classifiers = [
+    "Development Status :: 2 - Pre-Alpha",
+    "Intended Audience :: Education",
+    "Programming Language :: Python :: 3",
+    "Topic :: Education",
+]
+dependencies = []
+
+[project.optional-dependencies]
+test = ["pytest"]
+build = ["openpyxl"]
+
+[project.urls]
+Homepage = "https://github.com/emkay-voice/ovos-teacher-data-food-fr"
+Source = "https://ciqual.anses.fr"
+Teacher = "https://github.com/emkay-voice/ovos-skill-cooking-teacher"
+
+[project.entry-points."ovos.teacher.data"]
+food-fr = "ovos_teacher_data_food_fr:DATA"
+
+[tool.setuptools]
+packages = ["ovos_teacher_data_food_fr"]
+
+[tool.setuptools.package-data]
+ovos_teacher_data_food_fr = ["meta.json", "data/*.json"]
