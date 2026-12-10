@@ -4,7 +4,7 @@ build-backend = "setuptools.build_meta"
 
 [project]
 name = "ovos-teacher-data-food-fr"
-version = "0.1.0a1"
+version = "0.1.0a2"
 description = "What is in the food – nutrients per 100 g from Ciqual (France) – as a data package for Emkay's Cooking Teacher (ovos-teacher-core)."
 readme = "README.md"
 license = {text = "Apache-2.0 (code); data: Licence Ouverte / Open Licence 2.0 (etalab-2.0)"}

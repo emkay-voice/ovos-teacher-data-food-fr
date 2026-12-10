@@ -25,7 +25,7 @@ FOODS = {
     "lentils": 20360, "milk": 19033, "cheese": 12726, "yoghurt": 19593, "butter": 16400, "oil": 17130,
     "sweets": 31060, "cake": 23000, "fizzy_drink": 18018, "salmon": 25996, "beef": 6259, "nuts": 15000,
     "peas": 20037, "spinach": 20059, "kiwi": 13021, "blueberries": 13028, "avocado": 13004,
-    "chocolate": 31005, "crisps": 4004, "orange_juice": 2070, "honey": 31008, "liver_paste": 8305,
+    "chocolate": 31005, "milk_chocolate": 31004, "crisps": 4004, "orange_juice": 2070, "honey": 31008, "liver_paste": 8305,
     "peanut_butter": 15202,
 }
 #: start of the Ciqual column name -> the teacher's nutrient (units are in the name)

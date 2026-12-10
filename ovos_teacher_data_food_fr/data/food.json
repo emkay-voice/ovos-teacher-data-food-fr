@@ -985,6 +985,30 @@
     "folate": 22.3
    }
   },
+  "milk_chocolate": {
+   "code": "31004",
+   "name": "Chocolat au lait, tablette",
+   "per_100g": {
+    "energy_kcal": 550.0,
+    "energy_kj": 2300.0,
+    "protein": 7.5,
+    "carbohydrate": 58.9,
+    "fat": 30.8,
+    "sugar": 56.3,
+    "fibre": 2.9,
+    "calcium": 220.0,
+    "iron": 3.6,
+    "magnesium": 59.0,
+    "potassium": 510.0,
+    "sodium": 78.0,
+    "zinc": 1.1,
+    "vitamin_a": 42.8,
+    "vitamin_d": 1.5,
+    "vitamin_c": 1.58,
+    "vitamin_b12": 0.54,
+    "folate": 18.7
+   }
+  },
   "crisps": {
    "code": "4004",
    "name": "Chips de pommes de terre nature ou aromatisées",
